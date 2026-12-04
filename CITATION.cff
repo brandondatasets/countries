@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: "Himpfen"
     given-names: "Brandon"
-repository-code: "https://github.com/brandonhimpfen/countries"
+repository-code: "https://github.com/brandondatasets/countries"
 license: MIT
 version: "1.0.0"
 date-released: "2026-05-12"
